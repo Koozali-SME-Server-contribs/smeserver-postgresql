@@ -1,0 +1,5 @@
+#! /bin/sh
+
+cd /var/lib/pgsql/13 && \
+ find . -type f | xargs rm -f && \
+ rm -rf data/*

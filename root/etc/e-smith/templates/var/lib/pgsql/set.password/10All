@@ -1,0 +1,7 @@
+{
+    use esmith::util;
+    my $pw = esmith::util::LdapPassword();
+
+    $OUT .= "ALTER USER 'postgres' PASSWORD '$pw';\n";
+    $OUT .= "ALTER ROLE;\n";
+}

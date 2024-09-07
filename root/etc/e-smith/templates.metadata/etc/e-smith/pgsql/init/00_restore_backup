@@ -1,0 +1,3 @@
+UID="root"
+GID="postgres"
+PERMS=04550

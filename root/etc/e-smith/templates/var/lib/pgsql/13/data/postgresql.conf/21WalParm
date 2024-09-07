@@ -1,0 +1,7 @@
+wal_level = hot_standby
+max_wal_senders = 5
+min_wal_size = '32MB'
+max_wal_size = '32MB'
+##wal_keep_segments = 24
+hot_standby = on
+wal_log_hints = on

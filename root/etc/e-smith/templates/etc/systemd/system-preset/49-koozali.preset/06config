@@ -1,0 +1,1 @@
+{ push( @list, 'pgsql.init'); $OUT = ""; }

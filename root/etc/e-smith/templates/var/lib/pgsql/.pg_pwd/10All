@@ -1,0 +1,8 @@
+{
+    use esmith::util;
+
+    my $pw = esmith::util::LdapPassword();
+
+#	postgresql
+    $OUT .= "$pw;\n";
+}
