@@ -3,7 +3,7 @@ Summary: e-smith specific postgresql configuration and templates.
 Name: %{name}
 %define version 0.2.0
 %define pg_ver 13
-%define release 5
+%define release 6
 Version: %{version}
 Release: %{release}%{?dist}
 License: GPL
@@ -12,9 +12,9 @@ Source: %{name}-%{version}.tar.xz
 
 BuildRoot: /var/tmp/%{name}-%{version}-%{release}-buildroot
 BuildArch: noarch
-BuildRequires: e-smith-devtools >= 2.6.0-10
-Requires: e-smith-base >= 5.8.1
-Requires: e-smith-lib >= 2.6.0-14
+BuildRequires: smeserver-devtools >= 2.6.0-10
+Requires: smeserver-base >= 5.8.1
+Requires: smeserver-lib >= 2.6.0-14
 Requires: postgresql%{pg_ver}
 Requires: postgresql%{pg_ver}-server
 Requires: postgresql%{pg_ver}-libs
@@ -54,6 +54,9 @@ rm -rf $RPM_BUILD_ROOT
 %defattr(-,root,root)
 
 %changelog
+* Sun Sep 08 2024 fix-e-smith-pkg.sh by Trevor Batley <trevor@batley.id.au> 0.2.0-6.sme
+- Fix e-smith references in smeserver-postgresql [SME: 12732]
+
 * Sat Sep 07 2024 cvs2git.sh aka Brian Read <brianr@koozali.org> 0.2.0-5.sme
 - Roll up patches and move to git repo [SME: 12338]
 
