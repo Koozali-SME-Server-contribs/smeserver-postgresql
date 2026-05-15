@@ -6,7 +6,7 @@ then
     echo "postgresql is disabled - no tables dumped" >&2
     exit 0
 fi
-pgdumpall="/usr/pgsql-13/bin/pg_dumpall"
+pgdumpall="/usr/pgsql-17/bin/pg_dumpall"
 #avoid error could not change directory to
 cd /tmp
 umask 027

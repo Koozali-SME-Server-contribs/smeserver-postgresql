@@ -2,8 +2,8 @@ Summary: e-smith specific postgresql configuration and templates.
 %define name smeserver-postgresql
 Name: %{name}
 %define version 0.2.0
-%define pg_ver 13
-%define release 6
+%define pg_ver 17
+%define release 7
 Version: %{version}
 Release: %{release}%{?dist}
 License: GPL
@@ -54,6 +54,9 @@ rm -rf $RPM_BUILD_ROOT
 %defattr(-,root,root)
 
 %changelog
+* Thu May 14 2026 Jean-Philippe Pialasse <jpp@koozali.org> 0.2.0-7.sme
+- update for pgsql17 and SME11 [SME: 13460]
+
 * Sun Sep 08 2024 fix-e-smith-pkg.sh by Trevor Batley <trevor@batley.id.au> 0.2.0-6.sme
 - Fix e-smith references in smeserver-postgresql [SME: 12732]
 

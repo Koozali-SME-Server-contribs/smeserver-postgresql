@@ -19,6 +19,6 @@ END
     $OUT .= "##ssl_key_file = '$SystemName.$DomainName.key'         # (change requires restart)\n";
 }
 
-password_encryption = on
+password_encryption = md5
 
 shared_buffers = 128MB                  # min 128kB

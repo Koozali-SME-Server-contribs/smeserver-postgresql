@@ -21,7 +21,7 @@ event_link("pgsql-delete-dumped-tables", $event, "10");
 # When we do a restore, we want to start from a completely clean slate
 $event = "pre-restore";
 
-safe_symlink("stop", "root/etc/e-smith/events/$event/services2adjust/postgresql-13");
+safe_symlink("stop", "root/etc/e-smith/events/$event/services2adjust/postgresql-17");
 # Needs to be after shutdown of pgsqld
 event_link("pgsql-delete-db-files", $event, "99");
 
@@ -35,8 +35,6 @@ $event = "bootstrap-console-save";
 
 templates2events("/etc/e-smith/pgsql/init/00_restore_backup", $event);
 #  data dir must be empty for initdb
-#templates2events("/var/lib/pgsql/13/data/postgresql.conf", $event);
-#templates2events("/var/lib/pgsql/13/data/pg_hba.conf", $event);
 templates2events("/var/lib/pgsql/.pg_pwd", $event);
 templates2events("/var/lib/pgsql/set.password", $event);
 #templates2events("/etc/e-smith/pgsql/init/10postgresql_upgrade", "$event");
@@ -49,7 +47,7 @@ templates2events("/var/lib/pgsql/set.password", $event);
 #--------------------------------------------------
 $event = "timezone-update";
 
-safe_symlink("restart", "root/etc/e-smith/events/$event/services2adjust/postgresql-13");
+safe_symlink("restart", "root/etc/e-smith/events/$event/services2adjust/postgresql-17");
 
 #--------------------------------------------------
 # actions for smeserver-postgresql-update event
@@ -58,8 +56,6 @@ $event = "smeserver-postgresql-update";
 
 templates2events("/etc/e-smith/pgsql/init/00_restore_backup", $event);
 #  data dir must be empty for initdb
-#templates2events("/var/lib/pgsql/13/data/postgresql.conf", $event);
-#templates2events("/var/lib/pgsql/13/data/pg_hba.conf", $event);
 templates2events("/var/lib/pgsql/.pg_pwd", $event);
 templates2events("/var/lib/pgsql/set.password", $event);
 #templates2events("/etc/e-smith/pgsql/init/10postgresql_upgrade", $event);
@@ -71,6 +67,6 @@ templates2events("/var/lib/pgsql/set.password", $event);
 event_link('systemd-default', "$event", '88');
 event_link('systemd-reload', "$event", '89');
 
-safe_symlink("restart", "root/etc/e-smith/events/$event/services2adjust/postgresql-13");
+safe_symlink("restart", "root/etc/e-smith/events/$event/services2adjust/postgresql-17");
 safe_symlink("restart", "root/etc/e-smith/events/$event/services2adjust/pgsql.init");
 

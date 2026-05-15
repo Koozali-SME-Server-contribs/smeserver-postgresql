@@ -1,6 +1,6 @@
 #! /bin/sh
 
-PG_VERSION='13'
+PG_VERSION='17'
 
 exec 2>&1
 if !( /usr/pgsql-${PG_VERSION}/bin/postgresql-${PG_VERSION}-check-db-dir /var/lib/pgsql/${PG_VERSION}/data > /dev/null )

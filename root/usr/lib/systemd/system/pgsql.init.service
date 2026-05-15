@@ -1,8 +1,8 @@
 [Unit]
 SourcePath=/etc/rc.d/init.d/pgsql.init
-Description=Koozali SME Server pgsql DB injector for postgresql-13
-After=postgresql-13.service
-Requires=postgresql-13.service
+Description=Koozali SME Server pgsql DB injector for postgresql-17
+After=postgresql-17.service
+Requires=postgresql-17.service
 
 [Service]
 Type=oneshot

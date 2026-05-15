@@ -32,8 +32,8 @@ if [ $1 != "start" ] && [ $1 != "restart" ]; then
     exit 0
 fi
 
-psql='/usr/pgsql-13/bin/psql'
-createdb='/usr/pgsql-13/bin/createdb'
+psql='/usr/pgsql-17/bin/psql'
+createdb='/usr/pgsql-17/bin/createdb'
 
 M="Waiting for postgresql to startup: ."
 for i in $(seq 1 30)
